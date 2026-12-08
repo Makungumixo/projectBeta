@@ -52,10 +52,12 @@ main, footer { position: relative; z-index: 1; }
   justify-content: space-between;
   min-height: 122px;
   padding: 0 max(24px, calc((100vw - var(--max)) / 2));
+  background: transparent;
   border-bottom: 1px solid transparent;
+  backdrop-filter: none;
   transition: background .25s ease, border-color .25s ease, backdrop-filter .25s ease;
 }
-.site-header.scrolled { background: rgba(5, 16, 28, .82); border-color: var(--line); backdrop-filter: blur(18px); }
+.site-header.scrolled { background: transparent; border-color: transparent; backdrop-filter: none; }
 nav ul { display: flex; align-items: center; gap: 1.7rem; margin: 0; padding: 0; list-style: none; }
 nav a { color: var(--muted); text-decoration: none; font-size: .88rem; font-weight: 700; transition: color .2s; }
 nav a:hover, nav a.active { color: var(--accent); }
